@@ -84,3 +84,24 @@ CETV-4
 凤凰香港
 翡翠台
 明珠台
+
+🇯🇵日本频道,#genre#
+NHK综合
+NHK教育
+日本电视台
+TBS电视台
+富士电视台
+朝日电视台
+东京电视台
+NHK World
+
+🌍国际频道,#genre#
+DW德国之声
+France24
+Sky News
+CGTN
+CGTN纪录
+Al Jazeera
+NHK World
+ABC News
+Bloomberg TV
